@@ -1,0 +1,63 @@
+/* Search input underline only */
+#search {
+  border: none;
+  border-bottom: 1px solid black;
+  outline: none;
+  background: transparent;
+  padding: 4px 6px;
+  font-size: 1rem;
+  color: #333;
+  width: 160px;
+}
+#search::placeholder {
+  color: #666;
+  opacity: 1;
+}
+
+i{
+  color: rgb(139, 6, 6);
+  font-size: 1.3rem;
+}
+/* Navbar must allow dropdown to overflow */
+.navbar { overflow: visible; }
+
+/* Link ka border shift se gap na bane */
+.navbar .nav-link{
+  border-bottom: 2px solid transparent;   /* default transparent */
+}
+.navbar .nav-link:hover{
+  border-bottom-color: #00b3ad;           /* sirf color change */
+}
+
+/* Mega menu positioning — NO margin-top / NO translateY gap */
+.mega-menu{
+  display: none;             /* JS se show karenge */
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background: #fff;
+  z-index: 1000;
+  opacity: 0;
+  transition: opacity .15s ease-in-out;
+  /* IMPORTANT: koi margin-top/transform yaha mat do */
+}
+
+/* Hover-bridge: invisible area jo gap ko cover karta hai */
+.mega-menu::before{
+  content: "";
+  position: absolute;
+  top: -12px;   /* bridge height */
+  left: 0;
+  right: 0;
+  height: 12px; /* cursor is bridge pe rahega to hover nahi tootega */
+}
+
+/* Show state (JS add/remove karega) */
+.nav-item.dropdown.show > .mega-menu{
+  display: block;
+  opacity: 1;
+}
+
+/* Spacing between top menu items */
+.navbar-nav { gap: 20px; }

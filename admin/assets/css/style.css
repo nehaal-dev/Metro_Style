@@ -1,0 +1,41 @@
+/* === Global Reset & Font === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  html, body {
+    height: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+  }
+  
+  /* === Sticky Footer Fix === */
+  main {
+    min-height: calc(100vh - 60px); /* Adjust if footer height changes */
+    display: flex;
+    flex-direction: column;
+  }
+  
+  footer.footer {
+    margin-top: auto;
+  }
+  
+  /* === Navbar Fix (Optional) === */
+  .navbar {
+    z-index: 1030;
+  }
+  
+  /* === Sidebar scroll removal fix === */
+  #sidenav-main {
+    height: 100vh;
+    overflow: hidden;
+  }
+  
+  /* === Sidebar internal scroll if needed === */
+  #sidenav-collapse-main {
+    overflow-y: auto;
+    max-height: calc(100vh - 80px);
+  }
+  
