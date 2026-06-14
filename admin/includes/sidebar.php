@@ -50,7 +50,7 @@
           <span class="nav-link-text ms-1">Sub Categories</span>
         </a>
       </li>
-      <!-- ADD Products -->
+      <!--  Product Management -- ADD Products -->
       <li class="nav-item">
         <a class="nav-link" href="add-product.php">
           <div class="icon icon-shape icon-sm shadow border-radius-md bg-white text-center me-2 d-flex align-items-center justify-content-center">
@@ -66,6 +66,55 @@
             <i class="fas fa-box-open text-dark"></i>
           </div>
           <span class="nav-link-text ms-1">All Products</span>
+        </a>
+      </li>
+      <!-- Manage Banners -->
+      <li class="nav-item">
+        <a class="nav-link" href="manage-banners.php">
+          <div class="icon icon-shape icon-sm shadow border-radius-md bg-white text-center me-2 d-flex align-items-center justify-content-center">
+            <i class="fas fa-image text-dark"></i>
+          </div>
+          <span class="nav-link-text ms-1">Manage Banners</span>
+        </a>
+      </li>
+      <!-- Orders  Managements-->
+      <li class="nav-item">
+        <a class="nav-link" href="orders.php">
+          <div class="icon icon-shape icon-sm shadow border-radius-md bg-white text-center me-2 d-flex align-items-center justify-content-center">
+            <i class="fas fa-shopping-cart text-dark"></i>
+          </div>
+          <span class="nav-link-text ms-1">Orders</span>
+        </a>
+      </li>
+
+      <!-- User & Customers -->
+      <li class="nav-item">
+        <a class="nav-link" href="customers.php">
+          <div class="icon icon-shape icon-sm shadow border-radius-md bg-white text-center me-2 d-flex align-items-center justify-content-center">
+            <i class="fas fa-users text-dark"></i>
+          </div>
+          <span class="nav-link-text ms-1">Customer Managements</span>
+        </a>
+      </li>
+
+
+      <!--  Discount & Coupons System -->
+      <li class="nav-item">
+        <a class="nav-link" href="coupons.php">
+          <div class="icon icon-shape icon-sm shadow border-radius-md bg-white text-center me-2 d-flex align-items-center justify-content-center">
+            <i class="fas fa-gift text-dark"></i>
+          </div>
+          <span class="nav-link-text ms-1">Discount/Coupons</span>
+        </a>
+      </li>
+
+      <!-- Reports & Analytics -->
+      <li class="nav-item">
+        <a class="nav-link" href="reports.php">
+          <div class="icon icon-shape icon-sm shadow border-radius-md bg-white text-center me-2 d-flex align-items-center justify-content-center">
+            <i class="fas fa-chart-line text-dark"></i>
+          </div>
+          <span class="nav-link-text ms-1">Reports/Analytics</span>
         </a>
       </li>
 
@@ -92,88 +141,27 @@
 
 
 
-
-
-
-      <!-- Orders -->
-      <li class="nav-item">
-        <a class="nav-link" href="orders.php">
-          <div class="icon icon-shape icon-sm shadow border-radius-md bg-white text-center me-2 d-flex align-items-center justify-content-center">
-            <i class="fas fa-shopping-cart text-dark"></i>
-          </div>
-          <span class="nav-link-text ms-1">Orders</span>
-        </a>
-      </li>
-
-      <!-- Customers -->
-      <li class="nav-item">
-        <a class="nav-link" href="customers.php">
-          <div class="icon icon-shape icon-sm shadow border-radius-md bg-white text-center me-2 d-flex align-items-center justify-content-center">
-            <i class="fas fa-users text-dark"></i>
-          </div>
-          <span class="nav-link-text ms-1">Customers</span>
-        </a>
-      </li>
-
-      <!-- Reports -->
-      <li class="nav-item">
-        <a class="nav-link" href="reports.php">
-          <div class="icon icon-shape icon-sm shadow border-radius-md bg-white text-center me-2 d-flex align-items-center justify-content-center">
-            <i class="fas fa-chart-line text-dark"></i>
-          </div>
-          <span class="nav-link-text ms-1">Reports</span>
-        </a>
-      </li>
-
-      <!-- Coupons -->
-      <li class="nav-item">
-        <a class="nav-link" href="coupons.php">
-          <div class="icon icon-shape icon-sm shadow border-radius-md bg-white text-center me-2 d-flex align-items-center justify-content-center">
-            <i class="fas fa-gift text-dark"></i>
-          </div>
-          <span class="nav-link-text ms-1">Coupons</span>
-        </a>
-      </li>
-
-      <!-- Inventory/Stock -->
-      <!-- <li class="nav-item">
-        <a class="nav-link" href="inventory.php">
-          <div class="icon icon-shape icon-sm shadow border-radius-md bg-white text-center me-2 d-flex align-items-center justify-content-center">
-            <i class="fas fa-cogs text-dark"></i>
-          </div>
-          <span class="nav-link-text ms-1">Inventory/Stock</span>
-        </a>
-      </li> -->
-
       <!-- Website Settings -->
-      <!-- <li class="nav-item">
+      <li class="nav-item">
         <a class="nav-link" href="settings.php">
           <div class="icon icon-shape icon-sm shadow border-radius-md bg-white text-center me-2 d-flex align-items-center justify-content-center">
             <i class="fas fa-cogs text-dark"></i>
           </div>
           <span class="nav-link-text ms-1">Website Settings</span>
         </a>
-      </li> -->
+      </li>
 
-      <!-- Admin Users -->
-      <!-- <li class="nav-item">
+      <!-- Admin  Roles and Permission  -->
+      <li class="nav-item">
         <a class="nav-link" href="users.php">
           <div class="icon icon-shape icon-sm shadow border-radius-md bg-white text-center me-2 d-flex align-items-center justify-content-center">
             <i class="fas fa-user-shield text-dark"></i>
           </div>
           <span class="nav-link-text ms-1">Admin Users</span>
         </a>
-      </li> -->
+      </li>
 
-      <!-- Logout -->
-      <!-- <li class="nav-item mt-3">
-        <a class="nav-link text-danger" href="logout.php">
-          <div class="icon icon-shape icon-sm shadow border-radius-md bg-white text-center me-2 d-flex align-items-center justify-content-center">
-            <i class="fas fa-sign-out-alt text-danger"></i>
-          </div>
-          <span class="nav-link-text ms-1">Logout</span>
-        </a>
-      </li> -->
+
 
     </ul>
   </div>

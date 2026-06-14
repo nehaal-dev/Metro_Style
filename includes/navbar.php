@@ -13,47 +13,54 @@ include __DIR__ . '/../config/db.php';
 
         <!-- Nav Items -->
         <div class="collapse navbar-collapse" id="navbarNavDropdown">
- 
+
             <ul class="navbar-nav mx-auto">
                 <?php
+                // category
                 $sql = "SELECT * FROM category WHERE status = 1 ORDER BY category_name ASC";
-                $result = $conn->query($sql);
+                $result = mysqli_query($conn, $sql);
 
-                if ($result->num_rows > 0) {
-                    while ($cat = $result->fetch_assoc()) {
-                        echo '
-            <li class="nav-item dropdown position-static">
-                <a class="nav-link text-dark fw-semibold" href="#">
-                    ' . $cat['category_name'] . '
-                </a>
-                <div class="dropdown-menu mega-menu p-4 mt-0 border-0 shadow">
-                    <div class="row">';
+                if (mysqli_num_rows($result) > 0) {
+                    while ($cat = mysqli_fetch_assoc($result)) {
+                ?>
+                        <li class="nav-item dropdown position-static">
+                            <!-- Category Name Clickable -->
+                            <a class="nav-link text-dark fw-semibold text-decoration-none"
+                                href="<?php echo $base_url; ?>user/products.php?category_id=<?php echo $cat['category_id']; ?>">
+                                <?php echo $cat['category_name']; ?>
+                            </a>
+                            <div class="dropdown-menu mega-menu p-4 mt-0 border-0 shadow">
+                                <div class="row">
+                                    <?php
+                                    // Subcategories
+                                    $sub_sql = "SELECT * FROM subcategory WHERE category_id = " . $cat['category_id'] . " AND status = 1 ORDER BY subcategory_name ASC";
+                                    $sub_res = mysqli_query($conn, $sub_sql);
 
-                        // Subcategories
-                        $sub_sql = "SELECT * FROM subcategory WHERE category_id = " . $cat['category_id'] . " AND status = 1 ORDER BY subcategory_name ASC";
-                        $sub_res = $conn->query($sub_sql);
+                                    if (mysqli_num_rows($sub_res) > 0) {
+                                        while ($sub = mysqli_fetch_assoc($sub_res)) {
+                                    ?>
+                                            <div class="col-md-3 mb-3">
+                                                <!-- Subcategory name clickable -->
+                                                <a href="products.php?sub=<?php echo $sub['subcategory_id']; ?>"
+                                                    class="d-block mb-1 fw-bold text-secondary text-decoration-none">
+                                                    <?php echo $sub['subcategory_name']; ?>
+                                                </a>
 
-                        if ($sub_res->num_rows > 0) {
-                            while ($sub = $sub_res->fetch_assoc()) {
-                                echo '
-                        <div class="col-md-3 mb-3">
-                            <h6 class="fw-bold">' . $sub['subcategory_name'] . '</h6>
-                            <a class="dropdown-item small text-muted" href="' . $base_url . '/products.php?sub=' . $sub['subcategory_id'] . '">View All</a>
-                        </div>';
-                            }
-                        } else {
-                            echo '<div class="col-md-12"><p class="text-muted">No Subcategories</p></div>';
-                        }
-
-                        echo '      </div>
-                </div>
-            </li>';
+                                            </div>
+                                    <?php
+                                        }
+                                    } else {
+                                        echo '<div class="col-md-12"><p class="text-muted">No Subcategories</p></div>';
+                                    }
+                                    ?>
+                                </div>
+                            </div>
+                        </li>
+                <?php
                     }
                 }
                 ?>
             </ul>
-
-
             <!-- Icons -->
             <ul class="navbar-nav ms-auto align-items-center">
                 <!-- Search -->
@@ -68,9 +75,20 @@ include __DIR__ . '/../config/db.php';
                     <a href="<?php echo $base_url; ?>/user/wishlist.php" class="nav-link"><i class="bi bi-heart fs-5"></i></a>
                 </li>
                 <!-- Cart -->
-                <li class="nav-item me-3">
+                <!-- <li class="nav-item me-3">
                     <a href="<?php echo $base_url; ?>/user/cart.php" class="nav-link"><i class="bi bi-bag fs-5"></i></a>
+                </li> -->
+                <li class="nav-item me-3 position-relative">
+                    <a href="<?php echo $base_url; ?>/user/cart.php" class="nav-link">
+                        <i class="bi bi-bag fs-5"></i>
+                        <span id="cart-count"
+                            class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                            0
+                        </span>
+                    </a>
                 </li>
+
+                
                 <!-- Profile -->
                 <li class="nav-item">
                     <a href="<?php echo $base_url; ?>/user/login.php" class="nav-link"><i class="bi bi-person fs-5"></i></a>

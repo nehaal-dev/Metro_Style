@@ -19,6 +19,8 @@
   <link rel="stylesheet" href="http://localhost/Metro_Style/assets/css/navbar.css">
   <link rel="stylesheet" href="http://localhost/Metro_Style/assets/css/hero.css">
 
+  <link rel="stylesheet" href="http://localhost/Metro_Style/assets/css/genz.css">
+
   <title>MyShop</title>
 </head>
 

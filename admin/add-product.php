@@ -1,6 +1,5 @@
 <?php include('auth-check.php'); ?>
 <?php include('includes/header.php');
-   // Load categories from DB
    include "../config/db.php";
 ?>
 
@@ -26,10 +25,9 @@
       <select name="category_id" class="form-control" required id="categorySelect">
         <option value="">Select Category</option>
         <?php
-      
         $cat = mysqli_query($conn, "SELECT * FROM category");
         while($row = mysqli_fetch_assoc($cat)){
-            echo "<option value=' ".$row['category_id'] ." '>".$row['category_name']."</option>" ;
+            echo "<option value='".$row['category_id']."'>".$row['category_name']."</option>" ;
         }
         ?>
       </select>
@@ -40,9 +38,6 @@
       <label>Sub Category</label>
       <select name="subcategory_id" class="form-control" required id="subCategorySelect">
         <option value="">Select Sub Category</option>
-        <?php
-     
-      ?>
       </select>
     </div>
 
@@ -88,11 +83,11 @@
       <input type="text" name="material" class="form-control" placeholder="Cotton, Denim">
     </div>
 
-    <!-- Image -->
+    <!-- Multiple Images -->
     <div class="mb-3">
-      <label>Product Image</label>
-      <input type="file" name="product_image" class="form-control" accept="image/*" required>
-      <img id="preview" src="" style="max-height:100px; margin-top:10px;" hidden>
+      <label>Product Images</label>
+      <input type="file" name="product_images[]" class="form-control" accept="image/*" multiple required>
+      <div id="preview-container" class="d-flex mt-2 gap-2"></div>
     </div>
 
     <!-- Description -->
@@ -108,11 +103,10 @@
 <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 <script>
 $(document).ready(function () {
-  
-  // Load Subcategories on category change
+
+  // Load Subcategories
   $('#categorySelect').change(function () {
     let catId = $(this).val();
-
     if (catId) {
        $.ajax({
         url:'../api/product/get-subCategory.php',
@@ -125,15 +119,25 @@ $(document).ready(function () {
     } else {
       $('#subCategorySelect').html('<option value="">Select Sub Category</option>');
     }
-});
-  // Image preview
-  $('input[name="product_image"]').change(function () {
-    const reader = new FileReader();
-    reader.onload = e => $('#preview').attr('src', e.target.result).show();
-    reader.readAsDataURL(this.files[0]);
   });
 
-  // Submit form
+  // Preview Multiple Images
+  $('input[name="product_images[]"]').change(function () {
+    $('#preview-container').empty(); // clear old previews
+    const files = this.files;
+    for (let i = 0; i < files.length; i++) {
+        const reader = new FileReader();
+        reader.onload = e => {
+            const img = $('<img>').attr('src', e.target.result)
+                                   .css({'width':'50px','height':'50px'})
+                                   .addClass('img-thumbnail');
+            $('#preview-container').append(img);
+        }
+        reader.readAsDataURL(files[i]);
+    }
+  });
+
+  // Submit Form
   $('#productForm').submit(function (e) {
     e.preventDefault();
     const formData = new FormData(this);
@@ -146,12 +150,11 @@ $(document).ready(function () {
       success: res => {
         alert(res.message);
         $('#productForm')[0].reset();
-        $('#preview').hide();
+        $('#preview-container').empty();
       }
     });
   });
 
 });
 </script>
-
 <?php include('includes/footer.php'); ?>

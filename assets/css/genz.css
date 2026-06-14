@@ -1,0 +1,45 @@
+/* Myntra-like Product Card */
+.subcategory-card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+  }
+  .subcategory-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  }
+  .subcategory-card img {
+    height: 280px;
+    object-fit: cover;
+    width: 100%;
+  }
+  .subcategory-card .card-body {
+    background: #fff;
+    padding: 15px;
+    text-align: center;
+  }
+  .subcategory-card .card-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #333;
+  }
+  .subcategory-card .offer-text {
+    font-size: 0.9rem;
+    color: #e63946;
+    margin-bottom: 8px;
+  }
+  .subcategory-card .shop-btn {
+    background: #000;
+    color: #fff;
+    font-size: 0.9rem;
+    padding: 6px 16px;
+    border-radius: 20px;
+    transition: background 0.3s ease;
+    text-decoration: none;
+  }
+  .subcategory-card .shop-btn:hover {
+    background: #e63946;
+    color: #fff;
+  }

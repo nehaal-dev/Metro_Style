@@ -99,7 +99,7 @@
   <div class="row g-4 row-cols-2 row-cols-md-4">
     <!-- Category Card -->
     <div class="col">
-      <a href="category.php?id=men" class="tile d-block">
+      <a href="user/category.php?id=men" class="tile d-block">
         <div class="tile-card">
           <img src="uploads/1755254977_m2.jpg" alt="Men">
         </div>

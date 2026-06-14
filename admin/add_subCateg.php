@@ -53,6 +53,18 @@ include('auth-check.php');
           <textarea name="meta_description" id="meta_description" class="form-control"></textarea>
         </div>
 
+
+        <div class="form-group">
+          <label>Sub-Category Image</label>
+          <input type="file" name="subCateg_img" id="subCateg_img" class="form-control" />
+        </div>
+
+        <div class="form-group">
+          <label>Offer</label>
+          <input type="text" name="offer_text" id="offer_text" class="form-control" />
+        </div>
+        
+
         <div class="form-group">
           <label>Status</label>
           <select name="status" id="status" class="form-control">

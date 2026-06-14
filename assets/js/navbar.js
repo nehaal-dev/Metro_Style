@@ -1,8 +1,8 @@
 document.addEventListener('DOMContentLoaded', function () {
   // Click disable so hover model chale
-  document.querySelectorAll('.nav-item.dropdown > .nav-link').forEach(a => {
-    a.addEventListener('click', e => e.preventDefault());
-  });
+  // document.querySelectorAll('.nav-item.dropdown > .nav-link').forEach(a => {
+  //   a.addEventListener('click', e => e.preventDefault());
+  // });
 
   // Hover open/close with a tiny delay (flicker reduce)
   const items = document.querySelectorAll('.nav-item.dropdown');
