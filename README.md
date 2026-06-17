@@ -132,6 +132,8 @@ Admin Side
 * Sales Analytics
 
 ⸻
+
+
 📸 Screenshots
 
  
@@ -147,6 +149,7 @@ Home Page
 
 <img width="1470" height="956" alt="Screenshot 2026-06-17 at 11 06 17 PM" src="https://github.com/user-attachments/assets/e17d9f34-cac2-4fcb-a476-c9eb937c9373" />
 
+
 <img width="1470" height="956" alt="Screenshot 2026-06-17 at 11 06 46 PM" src="https://github.com/user-attachments/assets/d3bdb64a-5cf2-4dbd-a959-4ae7c6a768f9" />
 
 
@@ -155,7 +158,6 @@ Product Page
  <img width="1470" height="956" alt="Screenshot 2026-06-17 at 11 08 32 PM" src="https://github.com/user-attachments/assets/ac19a0d5-a120-44c1-975c-71c4a7c213d6" />
 
  <img width="1470" height="956" alt="Screenshot 2026-06-17 at 11 08 39 PM" src="https://github.com/user-attachments/assets/8a711da8-29b6-4697-87f1-f41f670033ee" />
-
 
 
 Cart Page
