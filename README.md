@@ -134,21 +134,23 @@ Admin Side
 ⸻
 📸 Screenshots
 
-Add project screenshots here after completing major modules.
-![Admin]
+ 
+Admin
+
 <img width="1470" height="956" alt="Screenshot 2026-06-17 at 11 09 12 PM" src="https://github.com/user-attachments/assets/cb9a52d5-b4eb-475b-868b-0e19dac4c4fd" />
 
 <img width="1470" height="956" alt="Screenshot 2026-06-17 at 11 09 36 PM" src="https://github.com/user-attachments/assets/a72515bd-2d5e-4905-aaa6-fb2e65613922" />
 
 
 
-![Home Page]
+Home Page
+
 <img width="1470" height="956" alt="Screenshot 2026-06-17 at 11 06 17 PM" src="https://github.com/user-attachments/assets/e17d9f34-cac2-4fcb-a476-c9eb937c9373" />
 
 <img width="1470" height="956" alt="Screenshot 2026-06-17 at 11 06 46 PM" src="https://github.com/user-attachments/assets/d3bdb64a-5cf2-4dbd-a959-4ae7c6a768f9" />
 
 
-![Product Page]
+Product Page
 
  <img width="1470" height="956" alt="Screenshot 2026-06-17 at 11 08 32 PM" src="https://github.com/user-attachments/assets/ac19a0d5-a120-44c1-975c-71c4a7c213d6" />
 
@@ -156,7 +158,8 @@ Add project screenshots here after completing major modules.
 
 
 
-![Cart Page]
+Cart Page
+
  <img width="1470" height="956" alt="Screenshot 2026-06-17 at 11 07 55 PM" src="https://github.com/user-attachments/assets/e69bbdb9-dcdf-4704-b53d-4bfee1215462" />
 
 
